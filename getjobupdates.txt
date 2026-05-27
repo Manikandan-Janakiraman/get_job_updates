@@ -1,0 +1,94 @@
+Our Project Name:
+Get Job Updates - Job Portal
+
+From Front End:
+React, HTML, CSS, Java Script
+
+Back End:
+Mongo DB, Node JS, Express JS
+
+
+Login and Register Page for User and HR Point Of view
+
+User Point of View:
+Name, Email, Mobile Number, Resume format or manually insert data format
+
+HR Point of View:
+Job Roles and Responsibilities, Job Type, Job Location, Benefits, Salary Pay, Programming Language, Education Level, Industry, Date Posted
+
+
+In Home Page:
+Employer Search job category, experience or location based category then it automatically redirect to the given keyword related pages.
+
+
+
+Home Page Content:
+We create header, footer, Popular search for job fresher, experienced, work from home, full time job
+Top Companies
+Trending Job Roles
+Reviews
+Job By location
+Job by Category
+
+
+Job Page:
+
+	In Filter 
+		Relevance / Fresher
+		Location
+		Experience
+		Salary
+		Employment Type
+
+Job Description PAge:
+	Job Roles and Responsibilities
+	Job Type
+	Job Location
+	Benefits
+	Salary Pay
+	Programming Language
+	Education Level
+	Industry
+	Date Posted
+
+Register Page
+
+	User Login:
+		Login via OTP or login via password
+		
+	Register:
+		Upload Resume or Enter Manually
+		
+Recruiter Login & Register:
+		Company Login with OTP
+		Individual Dashboard to add, delete or view the job application datas
+		Logout
+
+
+
+Technology Stack
+Front-End:
+• React JS
+• HTML5
+• CSS3
+• JavaScript
+Back-End:
+• Node JS
+• Express JS
+• MongoDB
+
+
+
+Primary Color: #0052cc
+Light Color: #e2eaf8
+
+Hover Color: 
+
+Reference:
+https://superio-appdir.vercel.app/home-12
+
+
+
+
+
+	
